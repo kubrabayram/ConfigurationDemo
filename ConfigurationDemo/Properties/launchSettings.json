@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "ConfigurationDemo": {
+      "commandName": "Project",
+      "commandLineArgs": "--PUBLIC=\"bcd\""
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
